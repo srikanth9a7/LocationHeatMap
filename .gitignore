@@ -1,0 +1,16 @@
+# Generated outputs and local environment files
+.vs/
+**/bin/
+**/obj/
+*.user
+*.suo
+*.log
+*.apk
+*.aab
+*.db3
+*.db
+*.sqlite
+*.sqlite3
+
+# Never publish the actual Google Maps API key
+**/Platforms/Android/Resources/values/google_maps_api.xml

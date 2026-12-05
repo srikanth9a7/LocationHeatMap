@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Copy to Platforms/Android/Resources/values/google_maps_api.xml.
+         Do NOT commit that private file. -->
+    <string name="google_maps_key" translatable="false">ADD_YOUR_RESTRICTED_ANDROID_MAPS_KEY</string>
+</resources>

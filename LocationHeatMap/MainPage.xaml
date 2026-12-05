@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:maps="http://schemas.microsoft.com/dotnet/2021/maui/maps"
+             x:Class="LocationHeatMap.MainPage"
+             BackgroundColor="#F5F7FA">
+
+    <Grid RowDefinitions="Auto,*,Auto,Auto" Padding="0,10,0,15">
+        <VerticalStackLayout Grid.Row="0" Padding="16,5" Spacing="4">
+            <Label Text="Location Heat Map"
+                   FontSize="24" FontAttributes="Bold"
+                   TextColor="#252060" HorizontalOptions="Center" />
+            <Label Text="GPS Tracking and Location History"
+                   FontSize="13" TextColor="#666666"
+                   HorizontalOptions="Center" />
+        </VerticalStackLayout>
+
+        <!-- Native .NET MAUI Map backed by Google Maps on Android. -->
+        <maps:Map x:Name="TrackingMap"
+                  Grid.Row="1"
+                  MapType="Street"
+                  IsScrollEnabled="True"
+                  IsZoomEnabled="True"
+                  Margin="10,10,10,5" />
+
+        <VerticalStackLayout Grid.Row="2" Padding="15,8" Spacing="5">
+            <Label x:Name="StatusLabel" Text="Status: Loading saved locations..."
+                   FontSize="14" TextColor="#333333"
+                   HorizontalOptions="Center" />
+            <Label x:Name="CountLabel" Text="Saved Locations: 0"
+                   FontSize="14" TextColor="#333333"
+                   HorizontalOptions="Center" />
+        </VerticalStackLayout>
+
+        <Grid Grid.Row="3" ColumnDefinitions="*,*,*"
+              Padding="10,5" ColumnSpacing="6">
+            <Button x:Name="StartButton" Grid.Column="0"
+                    Text="Start" BackgroundColor="#24854D"
+                    TextColor="White" FontSize="13"
+                    IsEnabled="False" Clicked="OnStartClicked" />
+            <Button x:Name="StopButton" Grid.Column="1"
+                    Text="Stop" BackgroundColor="#C44A42"
+                    TextColor="White" FontSize="13"
+                    IsEnabled="False" Clicked="OnStopClicked" />
+            <Button x:Name="ClearButton" Grid.Column="2"
+                    Text="Clear History" BackgroundColor="#4332C4"
+                    TextColor="White" FontSize="12"
+                    IsEnabled="False" Clicked="OnClearClicked" />
+        </Grid>
+    </Grid>
+</ContentPage>
